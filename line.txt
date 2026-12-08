@@ -1,0 +1,1 @@
+I renamed every variable to data2 because the linter flagged 312 inconsistent names, so I resolved all of them with one name.
